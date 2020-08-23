@@ -6,3 +6,4 @@
 ## 퀴즈목록
 1. [200811 퀴즈와 풀이](https://github.com/sowon-dev/modernJsStudy/wiki/200811-%ED%80%B4%EC%A6%88-%EB%B0%8F-%ED%92%80%EC%9D%B4)
 1. [200818 퀴즈와 풀이](https://github.com/sowon-dev/modernJsStudy/wiki/200818-%ED%80%B4%EC%A6%88-%EB%B0%8F-%ED%92%80%EC%9D%B4)
+1. [200825 퀴즈와 풀이](https://github.com/sowon-dev/modernJsStudy/wiki/200825-%ED%80%B4%EC%A6%88-%EB%B0%8F-%ED%92%80%EC%9D%B4)
